@@ -1,13 +1,13 @@
 context:
-  version: "0.6.3"
+  version: "0.7.0_rc.0"
 
 package:
   name: dioxus
   version: ${{ version }}
 
 source:
-  url: https://github.com/DioxusLabs/dioxus/archive/v${{ version }}.tar.gz
-  sha256: 85aee32b0f86ac094451e533c5874d178d47e08b764b7a815d36cb91b80f042a
+  url: https://github.com/DioxusLabs/dioxus/archive/v0.7.0-rc.0.tar.gz
+  sha256: ea983f22d6c1ce908385ae5c0316f6154d058c9a7f4bf8db739f44e42a9caf50
 
 build:
   number: 0
